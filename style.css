@@ -24,6 +24,11 @@ button.play{margin-top:8px;border:0;border-radius:999px;background:var(--accent)
 .facts h2{font-size:15px;color:var(--muted);margin:0 0 2px;font-weight:600}
 .facts p{margin:0}
 .ex{font-style:italic}
+.pic{margin:22px 0;max-width:600px;border-radius:16px;overflow:hidden;background:var(--card)}
+.pic img{display:block;width:100%;height:auto}
+.pic figcaption{padding:12px 16px 14px}
+.pic h2{font-size:15px;color:var(--muted);margin:0 0 2px;font-weight:600}
+.pic p{margin:0;font-size:18px}
 .cta{margin:30px 0;padding:20px;border-radius:16px;background:var(--chip)}
 .cta h2{margin:0 0 6px;font-size:20px}
 .cta p{margin:0 0 14px}
