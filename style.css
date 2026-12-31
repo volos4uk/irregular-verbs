@@ -29,6 +29,11 @@ button.play{margin-top:8px;border:0;border-radius:999px;background:var(--accent)
 .pic figcaption{padding:12px 16px 14px}
 .pic h2{font-size:15px;color:var(--muted);margin:0 0 2px;font-weight:600}
 .pic p{margin:0;font-size:18px}
+.pic .tr{font-size:16px;color:var(--muted);margin-top:2px}
+.more{margin:26px 0}
+.more h2{font-size:18px;margin:0 0 6px}
+.more ul{margin:0;padding-left:20px}
+.more li{margin:4px 0}
 .cta{margin:30px 0;padding:20px;border-radius:16px;background:var(--chip)}
 .cta h2{margin:0 0 6px;font-size:20px}
 .cta p{margin:0 0 14px}
@@ -47,3 +52,40 @@ td.m{color:var(--muted)}
 .empty{display:none;color:var(--muted);padding:12px 0}
 footer{border-top:1px solid var(--line);margin-top:36px;color:var(--muted);font-size:14px}
 footer .wrap{padding:18px 16px}
+.tools{display:grid;gap:12px;margin:0 0 20px;padding:16px;border-radius:16px;background:var(--card)}
+.tools fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px}
+.tools label{cursor:pointer}
+.tools input[type=text]{width:100%;padding:10px 12px;font:inherit;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg)}
+.tools button{border:0;border-radius:12px;background:var(--accent);color:var(--accent-fg);font:inherit;font-weight:600;padding:10px 18px;cursor:pointer;margin-right:8px}
+.tools button.alt{background:var(--chip);color:var(--fg)}
+.tools [hidden]{display:none}
+.nf{color:#c62828;margin:0}
+.sheethead,.answers,.src,.paper{display:none}
+.isq .sheethead{display:flex;gap:28px;margin:18px 0 6px}
+.isq .sheethead span{flex:1;border-bottom:1px solid var(--muted);padding-bottom:4px}
+.isq .answers{display:block}
+.isq #t td{height:38px}
+.gap{color:transparent}
+table.num{counter-reset:n}
+table.num tbody tr{counter-increment:n}
+table.num tbody td:first-child:before{content:counter(n) ". ";color:var(--muted);font-weight:400}
+.mainlink{margin:-8px 0 18px}
+@media print{
+@page{size:A4;margin:12mm 14mm}
+:root{--bg:#fff;--fg:#000;--muted:#444;--line:#bbb}
+body{font-size:10pt;line-height:1.25}
+.wrap{max-width:none;padding:0}
+header.top,.tools,.cta,footer,.lead,.crumb,.pdfs,h1{display:none}
+.paper{display:block;font-size:14pt;font-weight:700;margin:0 0 4pt}
+table{font-size:10pt;line-height:1.15}
+th,td{padding:.9pt 5pt}
+th{font-size:9pt}
+thead{display:table-header-group}
+tr{break-inside:avoid}
+td a{color:#000}
+.isq #t td{height:9.6mm;vertical-align:bottom}
+.answers{break-before:page}
+.answers h2{margin:0 0 4pt;font-size:14pt}
+.answers td{padding:2.3pt 5pt}
+.src{display:block;margin:8px 0 0;font-size:8.5pt;color:#444}
+}
